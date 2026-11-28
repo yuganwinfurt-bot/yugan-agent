@@ -1,0 +1,14 @@
+/* Shared portfolio palette. Homepage aliases and all three login dialogs use these tokens. */
+:root {
+  --portfolio-primary: #0755ed;
+  --portfolio-primary-hover: #0645c5;
+  --portfolio-primary-soft: #edf4ff;
+  --portfolio-ink: #102237;
+  --portfolio-muted: #60758e;
+  --portfolio-line: #d9e3f2;
+  --portfolio-surface: #ffffff;
+  --portfolio-radius: 9px;
+  --portfolio-shell-radius: 12px;
+  --portfolio-control-radius: 7px;
+  --portfolio-font: 'DM Sans', 'Noto Sans SC', Arial, sans-serif;
+}

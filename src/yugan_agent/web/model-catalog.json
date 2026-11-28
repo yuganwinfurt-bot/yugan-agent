@@ -1,0 +1,33 @@
+{
+  "updated_at": "2026-11-22",
+  "update_policy": "内置目录按官方文档人工核对更新；不代表账号已获授权。新增模型需核对 ID、协议、视觉及强度能力后更新此文件并运行适配测试。未列出的模型请使用自定义接口；不会为其猜测强度能力。",
+  "providers": [
+    {"id":"deepseek","name":"DeepSeek","vendor":"DeepSeek","provider":"compatible","endpoint":"https://api.deepseek.com","hosts":["api.deepseek.com"],"source":"https://api-docs.deepseek.com/guides/thinking_mode/","models":[
+      {"id":"deepseek-flash","name":"DeepSeek Flash","role":"快速 / 通用","vision":true,"effort":{"low":{"thinking":{"type":"enabled"},"reasoning_effort":"low"},"standard":{"thinking":{"type":"enabled"},"reasoning_effort":"high"},"high":{"thinking":{"type":"enabled"},"reasoning_effort":"max"}}},
+      {"id":"deepseek-v4-pro","name":"DeepSeek V4 Pro","role":"推理","vision":false,"effort":{"low":{"thinking":{"type":"enabled"},"reasoning_effort":"low"},"standard":{"thinking":{"type":"enabled"},"reasoning_effort":"high"},"high":{"thinking":{"type":"enabled"},"reasoning_effort":"max"}}}
+    ]},
+    {"id":"openai","name":"OpenAI","vendor":"OpenAI","provider":"openai","endpoint":"https://api.openai.com/v1","hosts":["api.openai.com"],"source":"https://developers.openai.com/api/docs/guides/latest-model?model=gpt-5.4","models":[
+      {"id":"gpt-5.4","name":"GPT-5.4","role":"通用 / 推理","vision":true,"effort":{"low":{"reasoning_effort":"low"},"standard":{"reasoning_effort":"medium"},"high":{"reasoning_effort":"high"}}},
+      {"id":"gpt-4.1-mini","name":"GPT-4.1 mini","role":"快速","vision":true}
+    ]},
+    {"id":"gemini","name":"Google Gemini","vendor":"Google Gemini","provider":"compatible","endpoint":"https://generativelanguage.googleapis.com/v1beta/openai","hosts":["generativelanguage.googleapis.com"],"source":"https://aistudio.google.com/docs/openai","models":[
+      {"id":"gemini-4-hydrogen","name":"Gemini 4 Hydrogen","role":"通用 / 推理","vision":true,"effort":{"low":{"reasoning_effort":"low"},"standard":{"reasoning_effort":"medium"},"high":{"reasoning_effort":"high"}}}
+    ]},
+    {"id":"anthropic","name":"Anthropic Claude","vendor":"Claude","provider":"anthropic","endpoint":"https://api.anthropic.com","hosts":["api.anthropic.com"],"source":"https://platform.claude.com/docs/en/build-with-claude/effort","models":[
+      {"id":"claude-sonnet-4-6","name":"Claude Sonnet 4.6","role":"通用 / 推理","vision":true,"effort":{"low":{"output_config":{"effort":"low"}},"standard":{"output_config":{"effort":"medium"}},"high":{"output_config":{"effort":"high"}}}},
+      {"id":"claude-opus-4-6","name":"Claude Opus 4.6","role":"推理","vision":true,"effort":{"low":{"output_config":{"effort":"low"}},"standard":{"output_config":{"effort":"medium"}},"high":{"output_config":{"effort":"high"}}}}
+    ]},
+    {"id":"qwen","name":"阿里云百炼 / 通义千问","vendor":"通义千问","provider":"compatible","endpoint":"https://dashscope.aliyuncs.com/compatible-mode/v1","hosts":["dashscope.aliyuncs.com","dashscope-intl.aliyuncs.com"],"source":"https://help.aliyun.com/zh/model-studio/qwen-api-via-openai-chat-completions","models":[
+      {"id":"qwen-plus","name":"Qwen Plus","role":"通用","vision":false},
+      {"id":"qwen3-vl-plus","name":"Qwen3 VL Plus","role":"视觉 / 通用","vision":true}
+    ]},
+    {"id":"glm","name":"智谱 GLM","vendor":"智谱 GLM","provider":"compatible","endpoint":"https://open.bigmodel.cn/api/paas/v4","hosts":["open.bigmodel.cn"],"source":"https://docs.bigmodel.cn/cn/guide/models/text/glm-4.7","models":[
+      {"id":"glm-4.7","name":"GLM-4.7","role":"通用 / 编程","vision":false}
+    ]},
+    {"id":"kimi","name":"Moonshot / Kimi","vendor":"Kimi","provider":"compatible","endpoint":"https://api.moonshot.cn/v1","hosts":["api.moonshot.cn","api.moonshot.ai","api.kimi.com"],"source":"https://platform.kimi.com/docs/guide/use-reasoning-effort","models":[
+      {"id":"kimi-k3.1-pro","name":"Kimi K3.1 Pro","role":"推理 / 视觉","vision":true,"effort":{"low":{"reasoning_effort":"low"},"standard":{"reasoning_effort":"high"},"high":{"reasoning_effort":"max"}}},
+      {"id":"kimi-k3","name":"Kimi K3","role":"推理 / 视觉","vision":true,"effort":{"low":{"reasoning_effort":"low"},"standard":{"reasoning_effort":"high"},"high":{"reasoning_effort":"max"}}}
+    ]},
+    {"id":"custom","name":"自定义 OpenAI 兼容接口","vendor":"兼容接口","provider":"compatible","endpoint":"","hosts":[],"source":"","models":[]}
+  ]
+}
